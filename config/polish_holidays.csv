@@ -1,0 +1,150 @@
+Date,HolidayName,IsHoliday
+2020-01-01,New Year's Day,True
+2020-01-06,Epiphany,True
+2020-04-12,Easter Sunday,True
+2020-04-13,Easter Monday,True
+2020-05-01,National Day,True
+2020-05-03,National Day of the Third of May,True
+2020-05-31,Pentecost,True
+2020-06-11,Corpus Christi,True
+2020-08-15,Assumption Day,True
+2020-11-01,All Saints' Day,True
+2020-11-11,National Independence Day,True
+2020-12-25,Christmas Day,True
+2020-12-26,Second Day of Christmas,True
+2021-01-01,New Year's Day,True
+2021-01-06,Epiphany,True
+2021-04-04,Easter Sunday,True
+2021-04-05,Easter Monday,True
+2021-05-01,National Day,True
+2021-05-03,National Day of the Third of May,True
+2021-05-23,Pentecost,True
+2021-06-03,Corpus Christi,True
+2021-08-15,Assumption Day,True
+2021-11-01,All Saints' Day,True
+2021-11-11,National Independence Day,True
+2021-12-25,Christmas Day,True
+2021-12-26,Second Day of Christmas,True
+2022-01-01,New Year's Day,True
+2022-01-06,Epiphany,True
+2022-04-17,Easter Sunday,True
+2022-04-18,Easter Monday,True
+2022-05-01,National Day,True
+2022-05-03,National Day of the Third of May,True
+2022-06-05,Pentecost,True
+2022-06-16,Corpus Christi,True
+2022-08-15,Assumption Day,True
+2022-11-01,All Saints' Day,True
+2022-11-11,National Independence Day,True
+2022-12-25,Christmas Day,True
+2022-12-26,Second Day of Christmas,True
+2023-01-01,New Year's Day,True
+2023-01-06,Epiphany,True
+2023-04-09,Easter Sunday,True
+2023-04-10,Easter Monday,True
+2023-05-01,National Day,True
+2023-05-03,National Day of the Third of May,True
+2023-05-28,Pentecost,True
+2023-06-08,Corpus Christi,True
+2023-08-15,Assumption Day,True
+2023-11-01,All Saints' Day,True
+2023-11-11,National Independence Day,True
+2023-12-25,Christmas Day,True
+2023-12-26,Second Day of Christmas,True
+2024-01-01,New Year's Day,True
+2024-01-06,Epiphany,True
+2024-03-31,Easter Sunday,True
+2024-04-01,Easter Monday,True
+2024-05-01,National Day,True
+2024-05-03,National Day of the Third of May,True
+2024-05-19,Pentecost,True
+2024-05-30,Corpus Christi,True
+2024-08-15,Assumption Day,True
+2024-11-01,All Saints' Day,True
+2024-11-11,National Independence Day,True
+2024-12-25,Christmas Day,True
+2024-12-26,Second Day of Christmas,True
+2025-01-01,New Year's Day,True
+2025-01-06,Epiphany,True
+2025-04-20,Easter Sunday,True
+2025-04-21,Easter Monday,True
+2025-05-01,National Day,True
+2025-05-03,National Day of the Third of May,True
+2025-06-08,Pentecost,True
+2025-06-19,Corpus Christi,True
+2025-08-15,Assumption Day,True
+2025-11-01,All Saints' Day,True
+2025-11-11,National Independence Day,True
+2025-12-24,Christmas Eve,True
+2025-12-25,Christmas Day,True
+2025-12-26,Second Day of Christmas,True
+2026-01-01,New Year's Day,True
+2026-01-06,Epiphany,True
+2026-04-05,Easter Sunday,True
+2026-04-06,Easter Monday,True
+2026-05-01,National Day,True
+2026-05-03,National Day of the Third of May,True
+2026-05-24,Pentecost,True
+2026-06-04,Corpus Christi,True
+2026-08-15,Assumption Day,True
+2026-11-01,All Saints' Day,True
+2026-11-11,National Independence Day,True
+2026-12-24,Christmas Eve,True
+2026-12-25,Christmas Day,True
+2026-12-26,Second Day of Christmas,True
+2027-01-01,New Year's Day,True
+2027-01-06,Epiphany,True
+2027-03-28,Easter Sunday,True
+2027-03-29,Easter Monday,True
+2027-05-01,National Day,True
+2027-05-03,National Day of the Third of May,True
+2027-05-16,Pentecost,True
+2027-05-27,Corpus Christi,True
+2027-08-15,Assumption Day,True
+2027-11-01,All Saints' Day,True
+2027-11-11,National Independence Day,True
+2027-12-24,Christmas Eve,True
+2027-12-25,Christmas Day,True
+2027-12-26,Second Day of Christmas,True
+2028-01-01,New Year's Day,True
+2028-01-06,Epiphany,True
+2028-04-16,Easter Sunday,True
+2028-04-17,Easter Monday,True
+2028-05-01,National Day,True
+2028-05-03,National Day of the Third of May,True
+2028-06-04,Pentecost,True
+2028-06-15,Corpus Christi,True
+2028-08-15,Assumption Day,True
+2028-11-01,All Saints' Day,True
+2028-11-11,National Independence Day,True
+2028-12-24,Christmas Eve,True
+2028-12-25,Christmas Day,True
+2028-12-26,Second Day of Christmas,True
+2029-01-01,New Year's Day,True
+2029-01-06,Epiphany,True
+2029-04-01,Easter Sunday,True
+2029-04-02,Easter Monday,True
+2029-05-01,National Day,True
+2029-05-03,National Day of the Third of May,True
+2029-05-20,Pentecost,True
+2029-05-31,Corpus Christi,True
+2029-08-15,Assumption Day,True
+2029-11-01,All Saints' Day,True
+2029-11-11,National Independence Day,True
+2029-12-24,Christmas Eve,True
+2029-12-25,Christmas Day,True
+2029-12-26,Second Day of Christmas,True
+2030-01-01,New Year's Day,True
+2030-01-06,Epiphany,True
+2030-04-21,Easter Sunday,True
+2030-04-22,Easter Monday,True
+2030-05-01,National Day,True
+2030-05-03,National Day of the Third of May,True
+2030-06-09,Pentecost,True
+2030-06-20,Corpus Christi,True
+2030-08-15,Assumption Day,True
+2030-11-01,All Saints' Day,True
+2030-11-11,National Independence Day,True
+2030-12-24,Christmas Eve,True
+2030-12-25,Christmas Day,True
+2030-12-26,Second Day of Christmas,True
